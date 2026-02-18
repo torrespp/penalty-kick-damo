@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="soccer.css">
+    <script async defer src="soccer.js"></script> 
+    <title>Soccer By Pepi</title>
+</head>
+<body>
+<h1 id="feedback_h1">¡Tira Ahora!</h1>
+    <div id="score-display">
+        <p>Tiros: <span id="kicks-counter">0</span>/5 | Goles: <span id="goals-counter">0</span></p>
+    </div>
+    <div id="goal-net">
+        <div id="goalkeeper">
+            <div class="leg left-leg">
+                <div class="shoe left-shoe"></div> 
+            </div>
+            <div class="leg right-leg">
+                <div class="shoe right-shoe"></div> 
+            </div>
+        </div>
+    </div>
+
+    <div id="soccer-ball"></div>
+    
+        <div id="buttons-wrapper">
+            <p>Direccion del tiro</p>
+            <div class="shoot-buttons">
+                <button id="left-shoot-btn">↖</button>
+                <button id="center-shoot-btn">↑</button> 
+                <button id="right-shoot-btn">↗</button> 
+            </div>
+            <div class="bottom-shoot-buttons">
+                <button id="bottom-left-shoot-btn">↙</button>  
+                <button id="bottom-center-shoot-btn">↓</button> 
+                <button id="bottom-right-shoot-btn">↘</button> 
+            </div>
+            <button id="reset-btn" style="display:none; margin-top: 15px; padding: 10px 20px; font-size: 16px; cursor: pointer;">Play Again</button>
+        </div>
+        
+        <div id="goalkeeper-question" style="display:none; text-align:center; margin-top: 20px;">
+            <h2 style="color: #FFD700; font-size: 24px;">Dadas tus habilidades, has sido seleccionado para ser parte del equipo de Damos de Honor de Pepi, estás dispuesto a asumir el reto? ⚽</h2>
+            <div style="margin-top: 15px;">
+                <button id="yes-btn" style="margin: 0 10px; padding: 12px 30px; font-size: 18px; background: #00ff00; border: 3px solid #fff; cursor: pointer;">¡SÍ! 🧤</button>
+                <button id="no-btn" style="margin: 0 10px; padding: 12px 30px; font-size: 18px; background: #ff5555; border: 3px solid #fff; cursor: pointer;">No Gracias</button>
+            </div>
+        </div>
+        
+        <div id="celebration" style="display:none;"></div>
+        
+        <div id="selection-message" style="display:none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); text-align: center; z-index: 10000; border: 5px solid #FFD700;">
+            <h1 style="color: #FFD700; font-size: 32px; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">🎉 FELICIDADES! 🎉</h1>
+            <p style="color: #fff; font-size: 22px; margin: 20px 0; line-height: 1.6;">Has sido seleccionado para ser "Damo de Honor" el <strong style="color: #FFD700; font-size: 26px;">15 de mayo 2026</strong>!</p>
+            <p style="color: #fff; font-size: 18px; margin: 15px 0;">⚽ Alístate para ese gran encuentro! Pronto más información...⚽</p>
+            <button id="close-message-btn" style="margin-top: 25px; padding: 15px 40px; font-size: 18px; background: #FFD700; color: #000; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: transform 0.2s;">Close</button>
+        </div>
+        <div id="message-overlay" style="display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 9999;"></div>
+
+</div>
+    
+</body>
+</html>
